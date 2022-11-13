@@ -1,0 +1,15 @@
+{
+  "input": "src",
+  "main": "main",
+  "schema": {
+    "url": "https://cleword.cn/modelling/cards/schema"
+  },
+  "system": {
+    "name": "Cards",
+    "url": "https://cards.cleword.cn/#/system"
+  },
+  "version": "0.0.1",
+  "output": "out",
+  "name": "卡牌式课程221113",
+  "description": ""
+}

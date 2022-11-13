@@ -1,0 +1,38 @@
+$schema: Scene
+
+场景:
+
+  内容:
+
+  - 搜索案例卡牌:
+      标题: 卡牌模版演示-书籍分类推荐
+
+      作者: 大乾
+      头像: https://static.cleword.cn/images/51wCWhPxfG3HN0vqnQ1Lz.png
+
+      文档标题: 📚书籍文档
+      文档组:
+        - 名称: '例如-图书网站'
+          文档:
+            - 标题: 豆瓣读书TOP250
+              链接: https://book.douban.com/top250?start=0
+
+            - 标题: 当当网
+              链接: http://www.dangdang.com/
+
+        - 名称: '例如-风变科技'
+          文档:
+            - 标题: "风变科技"
+              链接: https://forchange.cn
+
+            - 标题: "课灵小馆"
+              链接: https://cleword.cn
+
+      标签组:
+
+      - 名称: 分类1:作者国籍
+        标签: [ 中国, 英国, 美国, 哥伦比亚, 日本, 法国, 丹麦, 以色列 ]
+
+      - 名称: 分类2:篇幅分类
+        标签: [ 短篇, 中篇, 长篇, 合集, 散文集 ]
+
